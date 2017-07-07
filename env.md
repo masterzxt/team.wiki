@@ -1,6 +1,6 @@
 # 环境
 1. 前端技术
-* [node-6.11.0](https://nodejs.org/en/download/)
+* [node-6.11.0](node-install)
 * [cordova](http://cordova.apache.org)
 * [vue](https://cn.vuejs.org/)
 
