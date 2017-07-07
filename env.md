@@ -4,10 +4,10 @@
 * [cordova](http://cordova.apache.org)
 
 2. 后台技术
-[maven](http://maven.apache.org/download.cgi)
-[spring-boot](http://projects.spring.io/spring-boot/)
-[mysql](https://www.mysql.com/downloads/)
-[redis](https://redis.io/download)
+* [maven](http://maven.apache.org/download.cgi)
+* [spring-boot](http://projects.spring.io/spring-boot/)
+* [mysql](https://www.mysql.com/downloads/)
+* [redis](https://redis.io/download)
 
 3. 原型制作
 * [modao](https://modao.cc/)
