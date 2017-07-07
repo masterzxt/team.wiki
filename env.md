@@ -9,5 +9,5 @@
 [mysql](https://www.mysql.com/downloads/)
 [redis](https://redis.io/download)
 
-3.原型
+3. 原型制作
 * [modao](https://modao.cc/)
