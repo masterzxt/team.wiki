@@ -1,7 +1,7 @@
 # 环境
 1. 前端技术
 * [node-6.11.0](node-install)
-* [cordova](http://cordova.apache.org)
+* [cordova](cordova-install)
 * [vue](https://cn.vuejs.org/)
 
 2. 后台技术
