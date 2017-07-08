@@ -6,9 +6,6 @@ npm install -g cordova
 ```
 # Android
 * [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-```
-https://services.gradle.org/distributions/
-```
 * [Android Studio](http://www.android-studio.org/)
 * [maven-3.3.9](http://maven.apache.org/download.cgi)
 * [gradle-3.4.1](https://services.gradle.org/distributions/)
