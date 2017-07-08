@@ -9,7 +9,7 @@ npm install -g cordova
 * Android SDK
 # IOS
 
-# browser
+# Browser
 ```
 cordova create MyApp
 cordova platform add browser
