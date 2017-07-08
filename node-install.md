@@ -17,6 +17,16 @@ ps: 区别 zip文件需要设置环境变量      msi文件自动设置了环境
 
 3. 验证 cmd中  输入 node -v 出现结果：v6.11.0 表示node 安装成功
 
+## more
+* 镜像修改
+```
+npm config set registry https://registry.npm.taobao.org（永久修改）
+npm --registry https://registry.npm.taobao.org install cordova(临时修改)
+```
+* 查看镜像
+```
+npm config get registry
+```
 
 
 
