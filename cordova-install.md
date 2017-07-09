@@ -6,8 +6,40 @@ npm install -g cordova
 ```
 # Android
 * [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. java 环境变量
+```
+JAVA_HOME=/opt/gradle/gradle-4.0.1/
+PATH 添加
+PATH=%JAVA_HOME%/bin
+```
+2. 验证
+```
+java -version
+java version "1.8.0_121"
+Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
+Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
+```
 * [Android Studio](http://www.android-studio.org/)
+```
+
+```
 * [maven-3.3.9](http://maven.apache.org/download.cgi)
+1. maven环境变量
+```
+MAVEN_HOME=/opt/gradle/gradle-4.0.1/
+PATH 添加
+PATH=%MAVEN_HOME%/bin
+```
+1. 验证
+```
+mvn -v
+Apache Maven 3.3.9 (ff8f5e7444045639af65f6095c62210b5713f426; 2017-04-04T03:39:06+08:00)
+Maven home: D:\dev\maven\apache-maven-3.3.9\bin\..
+Java version: 1.8.0_121, vendor: Oracle Corporation
+Java home: D:\dev\java\jdk1.8.0_121\jre
+Default locale: zh_CN, platform encoding: GBK
+OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+```
 * [gradle-3.4.1](https://services.gradle.org/distributions/)
 
 1. gradle环境变量
