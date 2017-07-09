@@ -20,7 +20,6 @@ Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
 Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
 ```
 * [Android Studio](http://www.android-studio.org/)
-```
 1. PATH 添加
 ```
 D:\work\android\sdk\tools
