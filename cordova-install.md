@@ -8,7 +8,7 @@ npm install -g cordova
 * [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 1. java 环境变量
 ```
-JAVA_HOME=/opt/gradle/gradle-4.0.1/
+JAVA_HOME=D:\dev\java\jdk1.8.0_121
 PATH 添加
 PATH=%JAVA_HOME%/bin
 ```
@@ -26,11 +26,11 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
 * [maven-3.3.9](http://maven.apache.org/download.cgi)
 1. maven环境变量
 ```
-MAVEN_HOME=/opt/gradle/gradle-4.0.1/
+MAVEN_HOME=D:\dev\maven\apache-maven-3.3.9
 PATH 添加
 PATH=%MAVEN_HOME%/bin
 ```
-1. 验证
+2. 验证
 ```
 mvn -v
 Apache Maven 3.3.9 (ff8f5e7444045639af65f6095c62210b5713f426; 2017-04-04T03:39:06+08:00)
@@ -44,7 +44,7 @@ OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 
 1. gradle环境变量
 ```
-GRADLE_HOME=/opt/gradle/gradle-4.0.1/
+GRADLE_HOME=D:\dev\gradle\gradle3.4.1\gradle-3.4.1
 PATH 添加
 PATH=%GRADLE_HOME%/bin
 ```
