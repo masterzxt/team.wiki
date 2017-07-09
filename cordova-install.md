@@ -48,7 +48,6 @@ android delete avd
 android list sdk
 android update sdk
 ```
-```
 * [maven-3.3.9](http://maven.apache.org/download.cgi)
 1. maven环境变量
 ```
