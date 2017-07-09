@@ -89,7 +89,10 @@ OS:           Windows 10 10.0 amd64
 ```
 * 环境安装之后
 ```
-
+cordova create MyApp
+cordova platform add android
+cordova run android    真机运行
+cordova run --emulator 模拟器运行 
 ```
 # IOS
 
