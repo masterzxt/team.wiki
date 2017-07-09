@@ -21,9 +21,33 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
 ```
 * [Android Studio](http://www.android-studio.org/)
 ```
-PATH 添加
+1. PATH 添加
+```
 D:\work\android\sdk\tools
 D:\work\android\sdk\platform-tools
+```
+2 .验证
+```
+android -help
+**************************************************************************
+The "android" command is deprecated.
+For manual SDK, AVD, and project management, please use Android Studio.
+For command-line tools, use tools\bin\sdkmanager.bat
+and tools\bin\avdmanager.bat
+**************************************************************************
+
+Invalid or unsupported command "-help"
+
+Supported commands are:
+android list target
+android list avd
+android list device
+android create avd
+android move avd
+android delete avd
+android list sdk
+android update sdk
+```
 ```
 * [maven-3.3.9](http://maven.apache.org/download.cgi)
 1. maven环境变量
