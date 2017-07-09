@@ -25,7 +25,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
 D:\work\android\sdk\tools
 D:\work\android\sdk\platform-tools
 ```
-2 .验证
+2. 验证
 ```
 android -help
 **************************************************************************
