@@ -47,7 +47,7 @@ android delete avd
 android list sdk
 android update sdk
 ```
-* [eclipse Gradle](http://www.vogella.com/tutorials/EclipseGradle/article.html)
+* [eclipse Gradle](http://www.vogella.com/tutorials/EclipseGradle/article.html)   
 1.直接看文章，没什么鸡巴好讲的
 * [maven-3.3.9](http://maven.apache.org/download.cgi)
 1. maven环境变量
